@@ -1,2 +1,2 @@
-# portfolio-Data-Analytics
+# Portfolio-Data-Analytics
 Case Studies &amp; projects
